@@ -1,0 +1,35 @@
+---
+product-family:
+  title: NetApp Console e NetApp Console distribuzione locale
+  lead: NetApp offre due modalità per eseguire la sua piattaforma unificata di gestione
+    dello storage con NetApp Console e NetApp Console con implementazione locale.
+    Entrambe condividono una base comune, ma differiscono per architettura, connettività,
+    funzionalità e modello operativo.
+  summary: 'NetApp offre due modalità di esecuzione per la sua piattaforma unificata
+    di gestione dello storage: NetApp Console e NetApp Console con implementazione
+    locale. Entrambe condividono una base comune, ma differiscono per architettura,
+    connettività, funzionalità e modello operativo.'
+  sidebarlinks:
+  - title: Tutti
+    tags: all
+    class: active
+  - title: NetApp Console
+    tags: console
+  - title: NetApp Console distribuzione locale
+    tags: console-local
+  tiles:
+  - title: Scopri NetApp Console e la distribuzione locale di NetApp Console
+    url: "/intro-family.html"
+    summary: Confronta la distribuzione locale di NetApp Console con NetApp Console.
+    tags: all, console, console-local
+  - title: NetApp Console
+    url: "../console-family/index.html"
+    summary: Scopri come NetApp Console ti aiuta a gestire il tuo ambiente di cloud
+      storage ibrido.
+    tags: console, all
+  - title: NetApp Console distribuzione locale
+    url: "../console-local-family/index.html"
+    summary: Scopri come la distribuzione locale di NetApp Console offre ai team una
+      gestione intelligente della flotta in ambienti on-premises da un'unica piattaforma
+      di controllo sicura.
+    tags: console-local, all
