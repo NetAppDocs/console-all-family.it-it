@@ -19,7 +19,7 @@ product-family:
     tags: console-local
   tiles:
   - title: Scopri NetApp Console e la distribuzione locale di NetApp Console
-    url: "/intro-family.html"
+    url: intro-family.html
     summary: Confronta la distribuzione locale di NetApp Console con NetApp Console.
     tags: all, console, console-local
   - title: NetApp Console

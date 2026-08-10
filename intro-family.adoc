@@ -1,5 +1,4 @@
 ---
-sidebar: sidebar 
 permalink: intro-family.html 
 keywords: netapp console, netapp console local deployment, comparison, saas, self-hosted, deployment modes, on-premises, cloud, storage management, data sovereignty, agentless, ONTAP fleet management, policy enforcement, storage class policies, data residency, vCenter, fleet management, workload analyzer, identity federation, active directory, bring-your-own-license 
 summary: 'NetApp Console è un"applicazione SaaS che utilizza agenti Console per gestire sistemi di storage cloud e on-premises. NetApp Console local deployment è una macchina virtuale self-hosted e senza agenti per la gestione di flotte ONTAP su scala aziendale con applicazione delle policy, correzione delle discrepanze e piena sovranità dei dati.' 
@@ -28,7 +27,7 @@ NetApp ospita e gestisce NetApp Console come applicazione SaaS. Ti registri e in
 
 NetApp Console supporta anche la modalità limitata (installata nel tuo cloud pubblico con connettività outbound limitata) e la modalità privata (installata on-premises o nel tuo cloud senza connettività alla piattaforma NetApp Console, inclusi gli ambienti air-gapped).
 
-https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["Scopri le modalità di distribuzione della NetApp Console"^].
+https://docs.netapp.com/us-en/console-setup-admin/concept-modes.html["Scopri le modalità di distribuzione della NetApp Console"].
 
 NetApp Console supporta la più ampia gamma di sistemi di storage, inclusi cloud storage come Amazon FSx for ONTAP, Cloud Volumes ONTAP, Amazon S3, Google Cloud Storage, E-Series, StorageGRID e cluster ONTAP on-premises. Offre accesso alla suite completa di servizi dati NetApp, inclusi NetApp Backup and Recovery, NetApp Disaster Recovery, NetApp Ransomware Resilience, NetApp Copy and Sync e NetApp Data Classification. NetApp Console offre anche funzionalità dei contratti di supporto come Digital Advisor, Lifecycle Planning e dashboard di Sustainability.
 
@@ -57,7 +56,7 @@ La distribuzione locale della Console supporta i cluster ONTAP on-premises e Net
 
 La distribuzione locale tramite console è la soluzione ideale per le organizzazioni con grandi ambienti ONTAP on-premises che richiedono provisioning basato su policy, controlli di conformità automatizzati e piena sovranità dei dati.
 
-link:https://docs.netapp.com/us-en/concept-netapp-console-local.html["Scopri la distribuzione locale della NetApp Console^."]
+link:https://docs.netapp.com/us-en/console-local/concept-netapp-console-local.html["Scopri la distribuzione locale della NetApp Console^."]
 
 
 
