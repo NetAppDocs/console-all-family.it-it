@@ -18,16 +18,17 @@ product-family:
   - title: NetApp Console distribuzione locale
     tags: console-local
   tiles:
-  - title: Scopri NetApp Console e la distribuzione locale di NetApp Console
+  - title: Confronta NetApp Console e NetApp Console implementazione locale
     url: intro-family.html
-    summary: Confronta la distribuzione locale di NetApp Console con NetApp Console.
+    summary: Esplora le differenze tra la distribuzione locale di NetApp Console e
+      NetApp Console.
     tags: all, console, console-local
-  - title: NetApp Console
+  - title: Scopri la NetApp Console
     url: "../console-family/index.html"
     summary: Scopri come NetApp Console ti aiuta a gestire il tuo ambiente di cloud
       storage ibrido.
     tags: console, all
-  - title: NetApp Console distribuzione locale
+  - title: Scopri la distribuzione locale di NetApp Console
     url: "../console-local-family/index.html"
     summary: Scopri come la distribuzione locale di NetApp Console offre ai team una
       gestione intelligente della flotta in ambienti on-premises da un'unica piattaforma

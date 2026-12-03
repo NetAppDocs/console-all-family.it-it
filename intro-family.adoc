@@ -12,8 +12,8 @@ summary: 'Confronta NetApp Console (SaaS) con la distribuzione locale di NetApp 
 :imagesdir: ./media/
 
 
-
-NOTE: Scegli NetApp Console se gestisci ambienti cloud e on-premises e vuoi che NetApp gestisca l'infrastruttura della piattaforma. Scegli la distribuzione locale di NetApp Console se gestisci un ambiente di storage on-premises di grandi dimensioni e hai bisogno di una gestione dello storage basata su policy e di traffico di gestione che rimanga nella tua infrastruttura.
+[role="lead"]
+Scegli NetApp Console se gestisci ambienti cloud e on-premises e vuoi che NetApp gestisca l'infrastruttura della piattaforma. Scegli la distribuzione locale di NetApp Console se gestisci un ambiente di storage on-premises di grandi dimensioni e hai bisogno di una gestione dello storage basata su policy e di traffico di gestione che rimanga nella tua infrastruttura.
 
 
 

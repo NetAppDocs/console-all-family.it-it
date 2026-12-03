@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetApp offre due modalità di esecuzione per la sua piattaforma unificata di gestione dello storage: NetApp Console e NetApp Console con implementazione locale. Entrambe condividono una base comune, ma differiscono per architettura, connettività, funzionalità e modello operativo.</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console e NetApp Console distribuzione locale</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">Tutti</block>
-  <block id="5d36c82351500fc236fe9d9691648f1a" category="sidebar">Scopri NetApp Console e la distribuzione locale di NetApp Console</block>
-  <block id="5cd0a80889caa5e2b927a2adbed539cf" category="sidebar">Confronta la distribuzione locale di NetApp Console con NetApp Console.</block>
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">Scopri come NetApp Console ti aiuta a gestire il tuo ambiente di cloud storage ibrido.</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">Scopri come la distribuzione locale di NetApp Console offre ai team una gestione intelligente della flotta in ambienti on-premises da un'unica piattaforma di controllo sicura.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">Scopri la distribuzione locale di NetApp Console</block>
@@ -80,4 +78,5 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Console application (accesso tramite internet o VM)</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">VM di distribuzione locale della Console</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">Il traffico di gestione rimane nel tuo ambiente, ad eccezione dei messaggi AutoSupport, dei backup di Backup and Recovery su Amazon S3 o Azure Blob Storage e delle richieste all'endpoint del modello linguistico di grandi dimensioni che configuri</block>
+  <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">Esplora le differenze tra la distribuzione locale di NetApp Console e NetApp Console.</block>
 </blocks>
